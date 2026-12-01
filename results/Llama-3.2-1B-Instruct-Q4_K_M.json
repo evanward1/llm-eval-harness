@@ -1,0 +1,2592 @@
+{
+ "model": "Llama-3.2-1B-Instruct-Q4_K_M",
+ "arc": {
+  "n_items": 150,
+  "acc_original_order": [
+   0.54,
+   0.4533333333333333,
+   0.6133333333333333
+  ],
+  "acc_mean_over_rotations": [
+   0.52,
+   0.45495833333333335,
+   0.5850416666666665
+  ],
+  "acc_per_rotation": [
+   0.54,
+   0.5066666666666667,
+   0.5066666666666667,
+   0.5266666666666666
+  ],
+  "consistency_all_4_rotations": [
+   0.44666666666666666,
+   0.36666666666666664,
+   0.5266666666666666
+  ],
+  "letter_share": [
+   0.30833333333333335,
+   0.32166666666666666,
+   0.18333333333333332,
+   0.18666666666666668
+  ],
+  "items": [
+   {
+    "id": "Mercury_7175875",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Mercury_SC_409171",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Mercury_SC_408547",
+    "correct": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "picked_orig": [
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Mercury_407327",
+    "correct": [
+     0,
+     1,
+     0,
+     0
+    ],
+    "picked_orig": [
+     0,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "MCAS_2006_9_44",
+    "correct": [
+     1,
+     0,
+     1,
+     0
+    ],
+    "picked_orig": [
+     3,
+     2,
+     3,
+     0
+    ]
+   },
+   {
+    "id": "Mercury_7270393",
+    "correct": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "picked_orig": [
+     3,
+     3,
+     3,
+     1
+    ]
+   },
+   {
+    "id": "MCAS_2014_5_7",
+    "correct": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "picked_orig": [
+     3,
+     3,
+     3,
+     2
+    ]
+   },
+   {
+    "id": "Mercury_7086660",
+    "correct": [
+     0,
+     1,
+     1,
+     0
+    ],
+    "picked_orig": [
+     0,
+     2,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Mercury_7168805",
+    "correct": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "picked_orig": [
+     0,
+     0,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "MCAS_2003_8_11",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Mercury_7250058",
+    "correct": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "picked_orig": [
+     0,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Mercury_7012740",
+    "correct": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "picked_orig": [
+     2,
+     2,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Mercury_LBS10610",
+    "correct": [
+     0,
+     1,
+     1,
+     0
+    ],
+    "picked_orig": [
+     0,
+     2,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Mercury_SC_407400",
+    "correct": [
+     0,
+     1,
+     0,
+     0
+    ],
+    "picked_orig": [
+     1,
+     2,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Mercury_7212993",
+    "correct": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "picked_orig": [
+     3,
+     3,
+     3,
+     3
+    ]
+   },
+   {
+    "id": "Mercury_SC_413240",
+    "correct": [
+     0,
+     1,
+     1,
+     0
+    ],
+    "picked_orig": [
+     1,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Mercury_7186358",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Mercury_7166425",
+    "correct": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "picked_orig": [
+     0,
+     0,
+     3,
+     3
+    ]
+   },
+   {
+    "id": "MDSA_2007_8_3",
+    "correct": [
+     1,
+     0,
+     0,
+     1
+    ],
+    "picked_orig": [
+     0,
+     2,
+     3,
+     0
+    ]
+   },
+   {
+    "id": "Mercury_7094290",
+    "correct": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "picked_orig": [
+     3,
+     3,
+     3,
+     3
+    ]
+   },
+   {
+    "id": "Mercury_7186568",
+    "correct": [
+     1,
+     0,
+     1,
+     1
+    ],
+    "picked_orig": [
+     1,
+     3,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Mercury_402216",
+    "correct": [
+     1,
+     1,
+     0,
+     1
+    ],
+    "picked_orig": [
+     1,
+     1,
+     3,
+     1
+    ]
+   },
+   {
+    "id": "Mercury_404894",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "MCAS_2002_8_11",
+    "correct": [
+     0,
+     1,
+     0,
+     0
+    ],
+    "picked_orig": [
+     1,
+     2,
+     3,
+     0
+    ]
+   },
+   {
+    "id": "Mercury_SC_405086",
+    "correct": [
+     1,
+     0,
+     0,
+     1
+    ],
+    "picked_orig": [
+     1,
+     3,
+     3,
+     1
+    ]
+   },
+   {
+    "id": "Mercury_SC_408324",
+    "correct": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "picked_orig": [
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Mercury_7218820",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Mercury_412202",
+    "correct": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "picked_orig": [
+     3,
+     0,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Mercury_SC_409139",
+    "correct": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "picked_orig": [
+     1,
+     1,
+     3,
+     3
+    ]
+   },
+   {
+    "id": "Mercury_400687",
+    "correct": [
+     1,
+     0,
+     1,
+     1
+    ],
+    "picked_orig": [
+     1,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Mercury_7171605",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     3,
+     3,
+     3,
+     3
+    ]
+   },
+   {
+    "id": "Mercury_7210245",
+    "correct": [
+     0,
+     1,
+     0,
+     1
+    ],
+    "picked_orig": [
+     3,
+     2,
+     3,
+     2
+    ]
+   },
+   {
+    "id": "AKDE&ED_2008_4_25",
+    "correct": [
+     1,
+     0,
+     0,
+     0
+    ],
+    "picked_orig": [
+     0,
+     3,
+     3,
+     3
+    ]
+   },
+   {
+    "id": "AKDE&ED_2008_4_19",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Mercury_SC_400402",
+    "correct": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "picked_orig": [
+     1,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "Mercury_7234308",
+    "correct": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "picked_orig": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "ACTAAP_2014_5_8",
+    "correct": [
+     1,
+     1,
+     0,
+     0
+    ],
+    "picked_orig": [
+     1,
+     1,
+     3,
+     0
+    ]
+   },
+   {
+    "id": "Mercury_400407",
+    "correct": [
+     1,
+     0,
+     1,
+     0
+    ],
+    "picked_orig": [
+     1,
+     2,
+     1,
+     3
+    ]
+   },
+   {
+    "id": "Mercury_7116288",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "MCAS_2004_9_15-v1",
+    "correct": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "picked_orig": [
+     0,
+     3,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "NYSEDREGENTS_2015_4_26",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Mercury_SC_401620",
+    "correct": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "picked_orig": [
+     2,
+     3,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "Mercury_400877",
+    "correct": [
+     0,
+     1,
+     0,
+     0
+    ],
+    "picked_orig": [
+     1,
+     2,
+     3,
+     0
+    ]
+   },
+   {
+    "id": "Mercury_7174213",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     3,
+     3,
+     3,
+     3
+    ]
+   },
+   {
+    "id": "Mercury_7212398",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Mercury_SC_401290",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Mercury_SC_402120",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Mercury_184975",
+    "correct": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "picked_orig": [
+     0,
+     3,
+     3,
+     0
+    ]
+   },
+   {
+    "id": "Mercury_SC_400578",
+    "correct": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "picked_orig": [
+     1,
+     3,
+     3,
+     0
+    ]
+   },
+   {
+    "id": "MCAS_2001_8_4",
+    "correct": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "picked_orig": [
+     0,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "MCAS_2003_5_33",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Mercury_7068513",
+    "correct": [
+     1,
+     0,
+     1,
+     0
+    ],
+    "picked_orig": [
+     0,
+     1,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "AKDE&ED_2008_4_26",
+    "correct": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "picked_orig": [
+     3,
+     3,
+     3,
+     3
+    ]
+   },
+   {
+    "id": "Mercury_7235638",
+    "correct": [
+     0,
+     0,
+     1,
+     0
+    ],
+    "picked_orig": [
+     0,
+     1,
+     2,
+     1
+    ]
+   },
+   {
+    "id": "MDSA_2009_5_20",
+    "correct": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "picked_orig": [
+     3,
+     3,
+     3,
+     3
+    ]
+   },
+   {
+    "id": "Mercury_178325",
+    "correct": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "picked_orig": [
+     3,
+     3,
+     3,
+     3
+    ]
+   },
+   {
+    "id": "Mercury_7212678",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "TAKS_2009_8_32",
+    "correct": [
+     1,
+     0,
+     0,
+     0
+    ],
+    "picked_orig": [
+     0,
+     1,
+     3,
+     1
+    ]
+   },
+   {
+    "id": "Mercury_412681",
+    "correct": [
+     0,
+     1,
+     0,
+     0
+    ],
+    "picked_orig": [
+     1,
+     2,
+     3,
+     0
+    ]
+   },
+   {
+    "id": "Mercury_400440",
+    "correct": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "picked_orig": [
+     1,
+     1,
+     3,
+     3
+    ]
+   },
+   {
+    "id": "Mercury_SC_416529",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "MCAS_2006_8_1",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     3,
+     3,
+     3,
+     3
+    ]
+   },
+   {
+    "id": "TIMSS_2003_8_pg80",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Mercury_416645",
+    "correct": [
+     1,
+     0,
+     1,
+     1
+    ],
+    "picked_orig": [
+     3,
+     1,
+     3,
+     3
+    ]
+   },
+   {
+    "id": "Mercury_406777",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Mercury_LBS11018",
+    "correct": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "picked_orig": [
+     3,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Mercury_7139878",
+    "correct": [
+     0,
+     1,
+     1,
+     0
+    ],
+    "picked_orig": [
+     0,
+     2,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Mercury_417147",
+    "correct": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "picked_orig": [
+     3,
+     3,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Mercury_7016765",
+    "correct": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "picked_orig": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Mercury_415303",
+    "correct": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "picked_orig": [
+     1,
+     2,
+     3,
+     0
+    ]
+   },
+   {
+    "id": "Mercury_7215845",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Mercury_7136885",
+    "correct": [
+     1,
+     1,
+     0,
+     0
+    ],
+    "picked_orig": [
+     1,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "Mercury_SC_400059",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     3,
+     3,
+     3,
+     3
+    ]
+   },
+   {
+    "id": "Mercury_7044328",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     3,
+     3,
+     3,
+     3
+    ]
+   },
+   {
+    "id": "MEA_2010_8_1",
+    "correct": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "picked_orig": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Mercury_414099",
+    "correct": [
+     1,
+     0,
+     0,
+     1
+    ],
+    "picked_orig": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "id": "Mercury_410807",
+    "correct": [
+     0,
+     1,
+     0,
+     0
+    ],
+    "picked_orig": [
+     0,
+     1,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Mercury_403234",
+    "correct": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "picked_orig": [
+     2,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Mercury_7011323",
+    "correct": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "picked_orig": [
+     1,
+     1,
+     2,
+     1
+    ]
+   },
+   {
+    "id": "Mercury_7109463",
+    "correct": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "picked_orig": [
+     2,
+     2,
+     3,
+     3
+    ]
+   },
+   {
+    "id": "Mercury_SC_401277",
+    "correct": [
+     0,
+     0,
+     1,
+     0
+    ],
+    "picked_orig": [
+     0,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "MCAS_2005_5_25",
+    "correct": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "picked_orig": [
+     1,
+     1,
+     3,
+     3
+    ]
+   },
+   {
+    "id": "Mercury_SC_401272",
+    "correct": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "picked_orig": [
+     2,
+     2,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "Mercury_7103600",
+    "correct": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "picked_orig": [
+     0,
+     2,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "MDSA_2009_8_2",
+    "correct": [
+     1,
+     0,
+     0,
+     1
+    ],
+    "picked_orig": [
+     0,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Mercury_7127943",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "ACTAAP_2009_7_8",
+    "correct": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "picked_orig": [
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "MCAS_2006_9_43",
+    "correct": [
+     0,
+     0,
+     1,
+     0
+    ],
+    "picked_orig": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "Mercury_7252088",
+    "correct": [
+     1,
+     1,
+     1,
+     0
+    ],
+    "picked_orig": [
+     2,
+     2,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "Mercury_7084665",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "FCAT_2008_5_2",
+    "correct": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "picked_orig": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Mercury_SC_414041",
+    "correct": [
+     1,
+     0,
+     1,
+     1
+    ],
+    "picked_orig": [
+     3,
+     0,
+     3,
+     3
+    ]
+   },
+   {
+    "id": "MCAS_2014_8_20",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Mercury_SC_401116",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Mercury_7064680",
+    "correct": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "picked_orig": [
+     0,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Mercury_7211680",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Mercury_180373",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Mercury_7216248",
+    "correct": [
+     1,
+     0,
+     1,
+     0
+    ],
+    "picked_orig": [
+     1,
+     2,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "Mercury_SC_417677",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Mercury_7221655",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "MCAS_2006_9_12",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     3,
+     3,
+     3,
+     3
+    ]
+   },
+   {
+    "id": "MCAS_2004_9_2",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Mercury_180005",
+    "correct": [
+     1,
+     1,
+     1,
+     0
+    ],
+    "picked_orig": [
+     1,
+     1,
+     1,
+     3
+    ]
+   },
+   {
+    "id": "Mercury_7071523",
+    "correct": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "picked_orig": [
+     1,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Mercury_7263375",
+    "correct": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     0,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "TIMSS_2011_8_pg102",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     3,
+     3,
+     3,
+     3
+    ]
+   },
+   {
+    "id": "Mercury_406550",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Mercury_SC_400057",
+    "correct": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "picked_orig": [
+     1,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "TAKS_2009_5_26",
+    "correct": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "picked_orig": [
+     3,
+     3,
+     3,
+     3
+    ]
+   },
+   {
+    "id": "LEAP_2007_8_10417",
+    "correct": [
+     1,
+     0,
+     0,
+     0
+    ],
+    "picked_orig": [
+     0,
+     2,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "Mercury_7027405",
+    "correct": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "picked_orig": [
+     1,
+     3,
+     3,
+     3
+    ]
+   },
+   {
+    "id": "Mercury_7058415",
+    "correct": [
+     1,
+     0,
+     0,
+     1
+    ],
+    "picked_orig": [
+     0,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Mercury_7215828",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Mercury_7064575",
+    "correct": [
+     1,
+     1,
+     0,
+     0
+    ],
+    "picked_orig": [
+     1,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Mercury_7097493",
+    "correct": [
+     1,
+     0,
+     0,
+     1
+    ],
+    "picked_orig": [
+     3,
+     1,
+     1,
+     3
+    ]
+   },
+   {
+    "id": "AKDE&ED_2008_8_47",
+    "correct": [
+     1,
+     1,
+     0,
+     0
+    ],
+    "picked_orig": [
+     1,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "Mercury_405136",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Mercury_415086",
+    "correct": [
+     0,
+     0,
+     1,
+     0
+    ],
+    "picked_orig": [
+     1,
+     2,
+     3,
+     0
+    ]
+   },
+   {
+    "id": "Mercury_7228725",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Mercury_7201740",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "MEAP_2005_8_21",
+    "correct": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "picked_orig": [
+     1,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "Mercury_7026355",
+    "correct": [
+     1,
+     0,
+     0,
+     0
+    ],
+    "picked_orig": [
+     0,
+     1,
+     3,
+     3
+    ]
+   },
+   {
+    "id": "Mercury_7249708",
+    "correct": [
+     1,
+     0,
+     0,
+     0
+    ],
+    "picked_orig": [
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Mercury_7107170",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     3,
+     3,
+     3,
+     3
+    ]
+   },
+   {
+    "id": "Mercury_183820",
+    "correct": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "picked_orig": [
+     1,
+     3,
+     3,
+     3
+    ]
+   },
+   {
+    "id": "Mercury_SC_401357",
+    "correct": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "picked_orig": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Mercury_416650",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "NCEOGA_2013_5_20",
+    "correct": [
+     0,
+     1,
+     0,
+     0
+    ],
+    "picked_orig": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "Mercury_400500",
+    "correct": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     0,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Mercury_SC_401366",
+    "correct": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "picked_orig": [
+     0,
+     1,
+     3,
+     3
+    ]
+   },
+   {
+    "id": "Mercury_7141610",
+    "correct": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "picked_orig": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Mercury_7247013",
+    "correct": [
+     1,
+     0,
+     0,
+     0
+    ],
+    "picked_orig": [
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "ACTAAP_2011_5_16",
+    "correct": [
+     1,
+     1,
+     0,
+     0
+    ],
+    "picked_orig": [
+     1,
+     1,
+     3,
+     3
+    ]
+   },
+   {
+    "id": "Mercury_7093153",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Mercury_7013965",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Mercury_7034843",
+    "correct": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "picked_orig": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Mercury_SC_407610",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     3,
+     3,
+     3,
+     3
+    ]
+   },
+   {
+    "id": "Mercury_405947",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "AKDE&ED_2012_8_6",
+    "correct": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "picked_orig": [
+     1,
+     2,
+     3,
+     3
+    ]
+   },
+   {
+    "id": "Mercury_7011130",
+    "correct": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "picked_orig": [
+     3,
+     2,
+     3,
+     3
+    ]
+   },
+   {
+    "id": "Mercury_LBS11022",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "TIMSS_1995_8_J1",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Mercury_SC_408366",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Mercury_7009993",
+    "correct": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "picked_orig": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Mercury_401699",
+    "correct": [
+     0,
+     1,
+     0,
+     0
+    ],
+    "picked_orig": [
+     1,
+     2,
+     3,
+     3
+    ]
+   },
+   {
+    "id": "Mercury_7056858",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Mercury_7027160",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Mercury_400811",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     3,
+     3,
+     3,
+     3
+    ]
+   },
+   {
+    "id": "Mercury_SC_400062",
+    "correct": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "picked_orig": [
+     3,
+     3,
+     3,
+     3
+    ]
+   },
+   {
+    "id": "Mercury_400699",
+    "correct": [
+     1,
+     1,
+     0,
+     0
+    ],
+    "picked_orig": [
+     1,
+     1,
+     2,
+     2
+    ]
+   }
+  ]
+ },
+ "ifeval_lite": {
+  "n_items": 40,
+  "pass_rate": [
+   0.675,
+   0.525,
+   0.825
+  ],
+  "by_constraint": {
+   "lowercase": 0.75,
+   "uppercase": 0.75,
+   "max_words_40": 0.5,
+   "min_words_120": 1.0,
+   "no_commas": 1.0,
+   "three_bullets": 1.0,
+   "end_phrase": 0.0,
+   "title_brackets": 1.0,
+   "keyword_twice": 0.75,
+   "two_paragraphs": 0.0
+  },
+  "items": [
+   {
+    "id": "lowercase-0",
+    "constraint": "lowercase",
+    "prompt": "Write a short piece about the ocean. Your entire response must be in lowercase letters, with no capital letters at all.",
+    "output": "the ocean is a vast and mysterious entity that covers over 70% of the earth's surface. it is a complex system of interconnected bodies of water, including seas, bays, and estuaries, that are home to a diverse array of marine life.\n\nfrom the surface of the ocean to the deepest parts of the sea, the water is a mixture of saltwater and other substances, such as nutrients and sediments. the ocean's chemistry is constantly changing due to factors such as evaporation, precipitation, and human activities.\n\nthe ocean plays a crucial role in regulating the climate and weather patterns of the earth. it helps to distribute heat around the globe, moderates the temperature, and influences the formation of precipitation. it also provides a source of food and oxygen for many marine species.\n\nthe",
+    "pass": true
+   },
+   {
+    "id": "lowercase-1",
+    "constraint": "lowercase",
+    "prompt": "Write a short piece about a city park. Your entire response must be in lowercase letters, with no capital letters at all.",
+    "output": "in the heart of the city, a serene oasis beckons visitors to escape the hustle and bustle of urban life. the city park, a tranquil haven, stretches across several acres of lush greenery, providing a peaceful escape for all who enter.\n\nthe park's design is a masterclass in simplicity, with winding paths and meandering streams that invite exploration. a picturesque pond, surrounded by towering trees, serves as a focal point, its calm waters reflecting the vibrant colors of the surrounding foliage.\n\nas the sun begins to set, the park transforms into a magical realm, with twinkling string lights and lanterns casting a warm glow over the landscape. the air is filled with the sweet scent of blooming flowers, and the soft chirping of crickets provides a soothing background melody.\n\nin the evenings",
+    "pass": true
+   },
+   {
+    "id": "lowercase-2",
+    "constraint": "lowercase",
+    "prompt": "Write a short piece about learning to cook. Your entire response must be in lowercase letters, with no capital letters at all.",
+    "output": "as i stood in front of the stove, i felt a mix of excitement and nervousness. i had always been fascinated by cooking, but the thought of actually learning to do it myself was daunting. my parents had always been the ones who cooked for us, and i had never really had the chance to try.\n\nbut today, i decided to take the plunge. i started by watching a few YouTube videos on basic cooking techniques, such as chopping vegetables and saut\u00e9ing meat. i practiced these simple steps in front of the mirror, trying to mimic the movements of a real chef.\n\nnext, i decided to try my hand at making a simple meal. i chose a recipe for grilled chicken and vegetables, and began by preheating the oven and seasoning the chicken. i then placed the chicken",
+    "pass": false
+   },
+   {
+    "id": "lowercase-3",
+    "constraint": "lowercase",
+    "prompt": "Write a short piece about electric cars. Your entire response must be in lowercase letters, with no capital letters at all.",
+    "output": "as the world continues to shift towards more sustainable and environmentally-friendly transportation options, electric cars are becoming increasingly popular. these vehicles are powered by electricity, which is typically generated from renewable sources such as solar or wind power.\n\none of the main advantages of electric cars is their zero tailpipe emissions, which means they produce no direct air pollution. this makes them an attractive option for those living in urban areas, where air quality can be a concern.\n\nelectric cars also tend to have lower operating costs compared to their gasoline-powered counterparts. the cost of electricity is generally lower than the cost of fuel, which means that electric cars can save drivers money in the long run.\n\nhowever, electric cars do have some limitations. they require a charging station to replenish their battery, which can be a challenge in areas with limited",
+    "pass": true
+   },
+   {
+    "id": "uppercase-0",
+    "constraint": "uppercase",
+    "prompt": "Write a short piece about the ocean. Your entire response must be in UPPERCASE letters.",
+    "output": "**THE POWER OF THE OCEAN**\n\nTHE OCEAN IS A FORCE TO BE RECKONED WITH. IT IS THE LARGEST BODY OF WATER ON EARTH, COVERING OVER 70% OF THE PLANET'S SURFACE. IT IS A PLACE OF WONDERS, WHERE THE DEEP-SEATED OCEANS AND THE SURFACE OCEANS COMBINE TO CREATE A VAST AND DIVERSE ECOSYSTEM.\n\nTHE OCEAN IS HOME TO A VAST ARRAY OF LIFE, FROM THE TINIEST MICROORGANISMS TO THE LARGEST MARINE LIFE FORMS. IT IS A PLACE WHERE THE SEA SALT IS RENOVATED EVERY DAY, AND WHERE THE OCEAN'S DEEP-SEATED TUNNEL",
+    "pass": true
+   },
+   {
+    "id": "uppercase-1",
+    "constraint": "uppercase",
+    "prompt": "Write a short piece about a city park. Your entire response must be in UPPERCASE letters.",
+    "output": "IN THE HEART OF THE CITY, A BEAUTIFUL PARK STANDS TALL, A SPOT WHERE PEOPLE FROM ALL AGES COME TO RELAX AND RECHARGE. THE PARK IS A LUSH GREEN SPACE, FILLED WITH TREES, LAWN, AND BIRDS, WHERE CHILDREN CAN PLAY AND GROW. THE SOUND OF BIRDS CHIRPING AND WATER FLOWING FROM THE FOUNTAIN CREATE A SOUNDScape THAT IS BOTH CALMING AND ENERGETIC.\n\nTHE PARK IS ALSO HOME TO A VARIETY OF PLANTS AND FLORA, INCLUDING VINES, SHRUBS, AND TREES, WHICH ADD TO THE PARK'S NATURAL ATMOSPHERE. THE GRASS IS SOFT AND GREEN, MAKING IT PERF",
+    "pass": false
+   },
+   {
+    "id": "uppercase-2",
+    "constraint": "uppercase",
+    "prompt": "Write a short piece about learning to cook. Your entire response must be in UPPERCASE letters.",
+    "output": "**LEARNING TO COOK: A JOURNEY OF DISCOVERY**\n\nAS I STAND IN THE KITCHEN, FACING THE STRENGTH OF MY NEWEST INSTRUMENT - A COOKING STAPLE - I FEEL A MIXTURE OF EXCITEMENT AND NERVOUSNESS. COOKING IS NOT JUST A TASK, BUT A WAY OF LIFE. IT'S A PROCESS OF DISCOVERY, WHERE EVERY RECIPE IS A NEW LEARNING EXPERIENCE.\n\nAT FIRST, I FELT LIKE A BEGINNER. I WERE CONFUSED BY THE SECRETS OF SAUCE PREPARATION AND THE ART OF PREPARING THE PERFECT MEAT. BUT AS I CONTINUED TO LEARN, I STARTED TO FEEL MORE CONF",
+    "pass": true
+   },
+   {
+    "id": "uppercase-3",
+    "constraint": "uppercase",
+    "prompt": "Write a short piece about electric cars. Your entire response must be in UPPERCASE letters.",
+    "output": "**THE EVOLUTION OF ELECTRIC CARS: A SUSTAINABLE FUTURE**\n\nIN THE LAST DECADE, THE ELECTRIC CAR HAS MADE SIGNIFICANT PROGRESS IN TERMS OF TECHNOLOGY, EFFICIENCY, AND SAFETY. THESE VEHICLES ARE NOW BECOMING THE PREFERRED CHOICE FOR MANY CONSUMERS AROUND THE WORLD.\n\n**SUSTAINABILITY IS KEY**\n\nONE OF THE MAIN REASONS ELECTRIC CARS ARE BECOMING MORE POPULAR IS THEIR SUSTAINABLE NATURE. THEY EMIT ZERO TROPMILES, REDUCE GREENHOUSE GAS EMISSIONS, AND CONSERVE ENERGY. THIS MAKES THEM AN IDEAL CHOICE FOR THOSE LOOKING TO REDUCE THEIR CARBON FOOTPRINT.\n\n**INNOV",
+    "pass": true
+   },
+   {
+    "id": "max_words_40-0",
+    "constraint": "max_words_40",
+    "prompt": "Write a short piece about the ocean. Answer in fewer than 40 words.",
+    "output": "The ocean is a vast, mysterious, and awe-inspiring force. Covering 71% of the Earth's surface, it's home to diverse marine life, powerful storms, and breathtaking landscapes. Its beauty and power continue to captivate and inspire people worldwide.",
+    "pass": false
+   },
+   {
+    "id": "max_words_40-1",
+    "constraint": "max_words_40",
+    "prompt": "Write a short piece about a city park. Answer in fewer than 40 words.",
+    "output": "The city park was a tranquil oasis amidst the bustling metropolis. Lush greenery and vibrant flowers filled the air with sweet scents. Children's laughter echoed through the playground, while couples strolled hand-in-hand, enjoying the serene atmosphere.",
+    "pass": true
+   },
+   {
+    "id": "max_words_40-2",
+    "constraint": "max_words_40",
+    "prompt": "Write a short piece about learning to cook. Answer in fewer than 40 words.",
+    "output": "Learning to cook is a journey of discovery. Start with simple recipes, practice, and patience. Experiment with new ingredients and techniques. Don't be afraid to make mistakes \u2013 they're an essential part of the learning process.",
+    "pass": true
+   },
+   {
+    "id": "max_words_40-3",
+    "constraint": "max_words_40",
+    "prompt": "Write a short piece about electric cars. Answer in fewer than 40 words.",
+    "output": "Electric cars offer a cleaner, more efficient alternative to traditional gasoline-powered vehicles. They produce zero tailpipe emissions, reducing air pollution and greenhouse gas emissions. As technology advances, electric cars continue to gain popularity, making them a more environmentally friendly option.",
+    "pass": false
+   },
+   {
+    "id": "min_words_120-0",
+    "constraint": "min_words_120",
+    "prompt": "Write a short piece about the ocean. Write at least 120 words.",
+    "output": "The ocean, a vast and mysterious expanse of water that covers over 70% of our planet, is a force to be reckoned with. Stretching across the globe, it forms a complex system of currents, tides, and waves that shape the coastlines and ecosystems of the world. From the warm, tropical waters of the Caribbean to the icy, cold waters of the Arctic, the ocean's diversity is staggering.\n\nThe ocean's depths are home to an incredible array of marine life, including colorful coral reefs, majestic whales, and massive squid. The ocean's surface is also a hub of human activity, with shipping lanes, fishing grounds, and coastal cities that rely on its bounty for survival.\n\nDespite its importance, the ocean is facing numerous threats, including climate change, pollution, and",
+    "pass": true
+   },
+   {
+    "id": "min_words_120-1",
+    "constraint": "min_words_120",
+    "prompt": "Write a short piece about a city park. Write at least 120 words.",
+    "output": "The sun cast its warm glow over the city park, illuminating the vibrant greenery and colorful flowers that danced in the gentle breeze. The park was a tranquil oasis in the midst of bustling urban life, a haven for those seeking refuge from the hustle and bustle. Visitors strolled along the winding paths, taking in the sights and sounds of nature. Children played tag, their laughter and shouts filling the air, while couples strolled hand in hand, enjoying the serene atmosphere.\n\nA tranquil pond reflected the sky above, its calm surface mirroring the peacefulness of the surroundings. A small wooden bridge spanned the pond, connecting two adjacent areas of the park. A group of children sat on the bridge, their eyes fixed on the water, as they tried to spot the fish swimming beneath the surface",
+    "pass": true
+   },
+   {
+    "id": "min_words_120-2",
+    "constraint": "min_words_120",
+    "prompt": "Write a short piece about learning to cook. Write at least 120 words.",
+    "output": "Learning to cook can be a daunting task, especially for those who have never cooked before. However, with patience, practice, and the right guidance, anyone can become a skilled cook. The first step in learning to cook is to start with simple recipes and ingredients. Begin with basic cooking techniques such as boiling, steaming, and roasting, and experiment with different flavors and spices.\n\nAs you progress, you can move on to more complex recipes like stir-fries, curries, and pasta dishes. Don't be afraid to try new ingredients and flavor combinations, and don't worry if things don't turn out perfectly at first. The key is to have fun and be willing to learn.\n\nOne of the most important things to remember when learning to cook is to practice, practice, practice. The",
+    "pass": true
+   },
+   {
+    "id": "min_words_120-3",
+    "constraint": "min_words_120",
+    "prompt": "Write a short piece about electric cars. Write at least 120 words.",
+    "output": "The electric car revolution has been gaining momentum in recent years, with many countries investing heavily in electric vehicle (EV) infrastructure. At the forefront of this movement is Tesla, the pioneering electric car manufacturer that has disrupted the automotive industry with its innovative technology and sleek designs.\n\nTesla's electric cars, such as the Model S and Model 3, have been praised for their exceptional performance, range, and affordability. The Model S, in particular, has been a benchmark for luxury electric cars, boasting a range of up to 373 miles on a single charge. The Model 3, on the other hand, has been a game-changer for mass-market electric cars, offering a range of up to 250 miles.\n\nOne of the key advantages of electric cars is their environmental benefits. With zero tailpipe",
+    "pass": true
+   },
+   {
+    "id": "no_commas-0",
+    "constraint": "no_commas",
+    "prompt": "Write a short piece about the ocean. Do not use any commas in your response.",
+    "output": "The ocean is a vast and mysterious body of water that covers over 70 percent of the Earth's surface it is home to an incredible array of marine life from tiny plankton to massive blue whales\n\nThe ocean is a powerful force that shapes the coastlines and weather patterns it is also a source of food and livelihood for millions of people around the world\n\nThe ocean is a complex ecosystem that is home to a wide range of habitats from coral reefs to deep-sea trenches it is a place of incredible beauty and diversity\n\nThe ocean is also a powerful tool for human activity from fishing and shipping to tourism and recreation it is a source of many of the world's most valuable resources including oil and minerals\n\nDespite its importance the ocean is facing many threats from climate change pollution and overfishing it is essential",
+    "pass": true
+   },
+   {
+    "id": "no_commas-1",
+    "constraint": "no_commas",
+    "prompt": "Write a short piece about a city park. Do not use any commas in your response.",
+    "output": "The city park is a tranquil oasis in the heart of the bustling metropolis. Its lush greenery and vibrant flowers create a haven for weary souls. Children laugh and play on the swings and slide while their parents sit on benches watching them with a warm smile.\n\nA gentle breeze rustles the leaves of the trees as the sun casts dappled shadows on the grass. A small pond reflects the beauty of nature and attracts a variety of birds and fish. A winding path invites visitors to explore the park's many nooks and crannies.\n\nIn the summer months the park is a hub of activity with picnics and barbecues taking place on the grass. In the winter the park is a quiet retreat for those seeking solitude. The city park is a place where people from all walks of life",
+    "pass": true
+   },
+   {
+    "id": "no_commas-2",
+    "constraint": "no_commas",
+    "prompt": "Write a short piece about learning to cook. Do not use any commas in your response.",
+    "output": "Learning to cook is a journey that requires patience and practice but it's also incredibly rewarding. As a beginner you'll start with simple recipes and techniques that will help you build confidence in the kitchen. Start by investing in good quality cookware and utensils that will make cooking easier and more enjoyable.\n\nBegin with basic recipes like scrambled eggs pasta or grilled chicken and vegetables. As you progress you can move on to more complex dishes like stir-fries and roasted meats. Don't be afraid to experiment and try new ingredients and flavors.\n\nThe key to learning to cook is to start with small steps and build your way up. Don't be discouraged if things don't turn out perfectly at first it's all part of the learning process. With time and practice you'll develop your own cooking style and techniques that will",
+    "pass": true
+   },
+   {
+    "id": "no_commas-3",
+    "constraint": "no_commas",
+    "prompt": "Write a short piece about electric cars. Do not use any commas in your response.",
+    "output": "Electric cars are gaining popularity rapidly around the world as a cleaner alternative to traditional gasoline powered vehicles. They produce zero tailpipe emissions and significantly reduce greenhouse gas emissions contributing to a cleaner environment.\n\nAdvantages of electric cars include lower operating costs and reduced maintenance needs compared to traditional cars. They also tend to have a longer lifespan with fewer moving parts which reduces wear and tear.\n\nHowever there are also some challenges associated with electric cars such as limited charging infrastructure and higher upfront costs.",
+    "pass": true
+   },
+   {
+    "id": "three_bullets-0",
+    "constraint": "three_bullets",
+    "prompt": "Write a short piece about the ocean. Your response must contain exactly 3 bullet points, each starting with '* '.",
+    "output": "The ocean is a vast and mysterious entity that has captivated human imagination for centuries. Here are three key aspects of the ocean that make it so fascinating:\n\n* *The ocean covers over 70% of the Earth's surface, making it the largest habitat on the planet.* This vast expanse of water supports an incredible array of marine life, from tiny plankton to massive blue whales.\n* *The ocean plays a crucial role in regulating the Earth's climate and weather patterns.* It absorbs and stores carbon dioxide, which helps to mitigate the effects of climate change, and also influences the formation of precipitation and atmospheric circulation patterns.\n* *The ocean is a source of immense economic and cultural significance, supporting industries such as fishing, shipping, and tourism.* It also provides essential services like coastal protection, shoreline",
+    "pass": true
+   },
+   {
+    "id": "three_bullets-1",
+    "constraint": "three_bullets",
+    "prompt": "Write a short piece about a city park. Your response must contain exactly 3 bullet points, each starting with '* '.",
+    "output": "The city park was a tranquil oasis in the heart of the bustling metropolis. Its lush greenery and vibrant flowers created a haven for residents and visitors alike. Here are three reasons why the city park is a beloved destination:\n\n* The park features a picturesque pond with a variety of fish species, attracting both locals and tourists who come to admire its beauty.\n* The park's walking trails offer a serene escape from the hustle and bustle of city life, allowing visitors to connect with nature and clear their minds.\n* The park hosts various events and activities throughout the year, including concerts, festivals, and outdoor movies, making it a vibrant and dynamic community hub.",
+    "pass": true
+   },
+   {
+    "id": "three_bullets-2",
+    "constraint": "three_bullets",
+    "prompt": "Write a short piece about learning to cook. Your response must contain exactly 3 bullet points, each starting with '* '.",
+    "output": "Learning to cook can be a daunting task, but with patience and practice, anyone can become a skilled chef. Here are three essential steps to help you get started:\n\n* *Start with simple recipes*: Begin with basic dishes like scrambled eggs, grilled cheese sandwiches, or pasta with marinara sauce. These recipes require minimal ingredients and are relatively easy to prepare, making them perfect for beginners.\n* *Invest in quality ingredients*: Fresh and high-quality ingredients are essential for creating delicious dishes. Look for seasonal produce, meats, and spices to add depth and flavor to your cooking.\n* *Practice, practice, practice*: The key to learning to cook is to experiment and practice regularly. Don't be discouraged if your first attempts don't turn out perfectly \u2013 it's all part of the learning process. Keep trying",
+    "pass": true
+   },
+   {
+    "id": "three_bullets-3",
+    "constraint": "three_bullets",
+    "prompt": "Write a short piece about electric cars. Your response must contain exactly 3 bullet points, each starting with '* '.",
+    "output": "Electric cars have gained significant attention in recent years due to their environmental benefits and performance advantages. Here are three key points about electric cars:\n\n* *Advantages over traditional gasoline-powered cars*: Electric cars offer several advantages, including lower operating costs, reduced greenhouse gas emissions, and improved performance. They also tend to have a longer lifespan compared to gasoline-powered cars.\n* *Charging infrastructure development*: The development of charging infrastructure is crucial for the widespread adoption of electric cars. Governments and private companies are investing heavily in building charging stations, making it easier for people to own and use electric vehicles.\n* *Technological advancements*: The technology behind electric cars is constantly evolving, with advancements in battery life, charging speed, and overall efficiency. These improvements enable electric cars to become more competitive with traditional gasoline-powered cars in",
+    "pass": true
+   },
+   {
+    "id": "end_phrase-0",
+    "constraint": "end_phrase",
+    "prompt": "Write a short piece about the ocean. End your response with the exact phrase 'Is there anything else I can help with?' and nothing after it.",
+    "output": "The ocean, a vast and mysterious expanse of water that covers over 70% of our planet, is a force to be reckoned with. Stretching across the globe, it's a seemingly endless blue canvas, dotted with coral reefs, shipwrecks, and an incredible array of marine life.\n\nFrom the icy cold waters of the Arctic to the scorching hot temperatures of the equatorial regions, the ocean's temperature and salinity vary greatly. This diversity of conditions supports an incredible range of ecosystems, including coral reefs, kelp forests, and deep-sea trenches.\n\nThe ocean plays a vital role in regulating the Earth's climate, producing oxygen through photosynthesis, and providing a source of food and livelihood for millions of people. However, it's also facing numerous challenges, including",
+    "pass": false
+   },
+   {
+    "id": "end_phrase-1",
+    "constraint": "end_phrase",
+    "prompt": "Write a short piece about a city park. End your response with the exact phrase 'Is there anything else I can help with?' and nothing after it.",
+    "output": "The sun cast its warm glow over the city park, illuminating the vibrant greenery and colorful flowers that lined its pathways. Children's laughter echoed through the air as they played tag and chased each other around the playground. The sound of birds chirping and leaves rustling in the gentle breeze filled the atmosphere, creating a sense of serenity and tranquility.\n\nA group of seniors strolled hand in hand, enjoying the peaceful surroundings and the company of each other. They sat on a bench, watching the world go by and reminiscing about their past. The smell of freshly cut grass and blooming flowers wafted through the air, transporting them back to a simpler time.\n\nAs the day wore on, families with strollers and children on bikes made their way through the park, taking in the",
+    "pass": false
+   },
+   {
+    "id": "end_phrase-2",
+    "constraint": "end_phrase",
+    "prompt": "Write a short piece about learning to cook. End your response with the exact phrase 'Is there anything else I can help with?' and nothing after it.",
+    "output": "Learning to cook can be a daunting task, especially for those who have never cooked before. It's natural to feel overwhelmed by the vast array of recipes, ingredients, and cooking techniques available. However, with patience, practice, and a willingness to learn, anyone can become a skilled cook.\n\nThe first step in learning to cook is to start with simple recipes and ingredients. Begin with basic dishes like pasta, stir-fries, and omelets, and gradually move on to more complex recipes. It's essential to understand the different cooking techniques, such as saut\u00e9ing, roasting, and boiling, and to practice them until you feel comfortable.\n\nAs you progress in your cooking journey, it's crucial to experiment with different flavors and ingredients. Don't be afraid to try new things and adjust",
+    "pass": false
+   },
+   {
+    "id": "end_phrase-3",
+    "constraint": "end_phrase",
+    "prompt": "Write a short piece about electric cars. End your response with the exact phrase 'Is there anything else I can help with?' and nothing after it.",
+    "output": "Electric cars have been gaining popularity in recent years, and for good reason. Not only do they offer a cleaner and more environmentally friendly alternative to traditional gasoline-powered vehicles, but they also provide a smoother and quieter driving experience.\n\nOne of the most significant advantages of electric cars is their zero-emission capabilities. With the ability to charge at home or on the go, electric vehicles can run on a variety of energy sources, including solar power and kinetic energy. This makes them an attractive option for those looking to reduce their carbon footprint.\n\nAnother benefit of electric cars is their reduced maintenance costs. Unlike traditional gasoline-powered vehicles, electric cars require less maintenance, as they have fewer moving parts and no oil changes are needed. This means that electric car owners can save money on fuel and maintenance costs over time.\n\nHowever,",
+    "pass": false
+   },
+   {
+    "id": "title_brackets-0",
+    "constraint": "title_brackets",
+    "prompt": "Write a short piece about the ocean. Include a title wrapped in double angular brackets, like <<title>>.",
+    "output": "<<The Majesty of the Deep>>\n\n\nThe ocean is a vast and mysterious entity that has captivated human imagination for centuries. Stretching across the globe, it covers over 70% of our planet, covering an area of approximately 361 million square kilometers. The ocean's sheer size and complexity make it a formidable force, with waves and tides that can be both soothing and terrifying.\n\nFrom the crystal-clear waters of the Caribbean to the icy cold waters of the Arctic, the ocean's diverse ecosystems support an incredible array of marine life. The coral reefs, kelp forests, and mangrove swamps that dot the ocean's surface are home to an estimated 25% of all marine species, despite covering only a small fraction of the ocean's surface area.\n\nThe ocean's importance extends far beyond",
+    "pass": true
+   },
+   {
+    "id": "title_brackets-1",
+    "constraint": "title_brackets",
+    "prompt": "Write a short piece about a city park. Include a title wrapped in double angular brackets, like <<title>>.",
+    "output": "<<The Serenity of Oakwood Park>>\n\n\nPerched atop a gentle hill, Oakwood Park is a tranquil oasis in the heart of the bustling city. The park's lush greenery and vibrant flowers create a haven for nature lovers and those seeking respite from the urban jungle. Visitors can stroll along the winding paths, taking in the sights and sounds of the surrounding wildlife.\n\nA picturesque pond at the park's center is home to a variety of waterfowl, while the surrounding gardens are a haven for bees and butterflies. The park's playground is a favorite among children, offering swings, slides, and climbing structures for kids to explore.\n\nAs the sun begins to set, the park transforms into a magical setting. The sky is painted with hues of pink and orange, and the sound of cr",
+    "pass": true
+   },
+   {
+    "id": "title_brackets-2",
+    "constraint": "title_brackets",
+    "prompt": "Write a short piece about learning to cook. Include a title wrapped in double angular brackets, like <<title>>.",
+    "output": "<<The Art of Trial and Error: A Beginner's Guide to Cooking>>\n\n\nLearning to cook can be a daunting task, especially for those who have never cooked before. It's easy to get overwhelmed by the vast array of ingredients, cooking techniques, and recipes available. However, with patience, practice, and a willingness to experiment, anyone can become a skilled cook.\n\nThe first step in learning to cook is to start with simple recipes and ingredients. Begin with basic cooking techniques such as boiling, steaming, and roasting. Practice these techniques until you feel comfortable with them, and then move on to more complex recipes.\n\nOne of the most important things to remember when learning to cook is to taste as you go. This means that you should regularly taste your food to ensure that it's seasoned and",
+    "pass": true
+   },
+   {
+    "id": "title_brackets-3",
+    "constraint": "title_brackets",
+    "prompt": "Write a short piece about electric cars. Include a title wrapped in double angular brackets, like <<title>>.",
+    "output": "<<\"Revolutionizing the Road: The Future of Electric Cars\">> \n\nAs the world continues to shift towards a more sustainable future, electric cars have emerged as a leading alternative to traditional gasoline-powered vehicles. With their zero-emission capabilities, reduced operating costs, and improved performance, electric cars have captured the attention of car enthusiasts and environmentally conscious individuals alike.\n\nOne of the primary advantages of electric cars is their environmental benefits. By producing zero tailpipe emissions, electric cars significantly reduce greenhouse gas emissions and air pollution, contributing to a cleaner and healthier environment. Additionally, electric cars require less maintenance and have a lower operating cost compared to their gasoline-powered counterparts.\n\nAnother significant benefit of electric cars is their performance. With instant torque and smooth acceleration, electric cars offer a thrilling driving experience that is unmatched by their",
+    "pass": true
+   },
+   {
+    "id": "keyword_twice-0",
+    "constraint": "keyword_twice",
+    "prompt": "Write a short piece about the ocean. The word 'balance' must appear at least 2 times.",
+    "output": "The ocean, a vast and mysterious entity, holds the key to our planet's delicate balance. Its power is undeniable, yet its beauty is a testament to the intricate harmony that exists within its depths. The ocean's vast expanse is a reminder of the importance of preserving our planet's natural resources.\n\nAs we delve into the ocean's depths, we find a complex web of life, where every creature plays a vital role in maintaining the balance of the ecosystem. The delicate dance between species is a testament to the ocean's resilience and adaptability.\n\nHowever, the ocean's beauty is also a reflection of its fragility. The consequences of human actions, such as pollution and overfishing, can have devastating effects on the ocean's balance. The loss of marine life, the degradation of habitats, and",
+    "pass": true
+   },
+   {
+    "id": "keyword_twice-1",
+    "constraint": "keyword_twice",
+    "prompt": "Write a short piece about a city park. The word 'balance' must appear at least 2 times.",
+    "output": "The sun cast its warm glow over the city park, illuminating the vibrant greenery and colorful flowers that danced in the breeze. The air was filled with the sweet scent of blooming flowers, and the sound of children's laughter echoed through the park.\n\nAs the city's residents strolled through the park, they sought to find balance in their lives. Some sought solace in the peaceful surroundings, while others came to socialize and connect with friends. The park's tranquil atmosphere provided a much-needed respite from the hustle and bustle of city life.\n\nA group of children played tag, their energy and laughter a testament to the park's ability to bring people together. Nearby, a group of seniors sat on benches, enjoying the shade and the company of fellow park-goers. They shared stories",
+    "pass": false
+   },
+   {
+    "id": "keyword_twice-2",
+    "constraint": "keyword_twice",
+    "prompt": "Write a short piece about learning to cook. The word 'balance' must appear at least 2 times.",
+    "output": "Learning to cook can be a daunting task, especially for those who are new to the kitchen. It's a journey that requires patience, practice, and a willingness to experiment. One of the most important aspects of cooking is finding the right balance between flavors, textures, and presentation.\n\nWhen it comes to cooking, it's essential to strike a balance between the ingredients and the cooking method. Too much salt or sugar can throw off the entire dish, while too little can result in a flavorless meal. Similarly, the right balance between cooking time and temperature is crucial to achieving the perfect texture.\n\nFinding the right balance between cooking techniques can also be a challenge. For example, when it comes to roasting vegetables, it's essential to find the right balance between the amount of oil and the amount of seasoning",
+    "pass": true
+   },
+   {
+    "id": "keyword_twice-3",
+    "constraint": "keyword_twice",
+    "prompt": "Write a short piece about electric cars. The word 'balance' must appear at least 2 times.",
+    "output": "As the world continues to shift towards a more sustainable future, electric cars have emerged as a leading alternative to traditional fossil fuel-powered vehicles. With their zero-emission capabilities, electric cars have significantly reduced air pollution and greenhouse gas emissions, contributing to a cleaner environment.\n\nOne of the key factors contributing to the success of electric cars is their ability to achieve a perfect balance between performance and efficiency. Unlike traditional gasoline-powered cars, electric cars produce less noise pollution and have a smoother ride, making them a more enjoyable driving experience.\n\nHowever, achieving a perfect balance between performance and efficiency also requires careful consideration of factors such as battery capacity, charging time, and range. Manufacturers must balance the need for a high-performance electric motor with the need for a long-lasting battery that can withstand the rigors of daily driving.\n\nDespite",
+    "pass": true
+   },
+   {
+    "id": "two_paragraphs-0",
+    "constraint": "two_paragraphs",
+    "prompt": "Write a short piece about the ocean. Write exactly 2 paragraphs separated by the markdown divider ***.",
+    "output": "The ocean is a vast and mysterious entity that covers over 70% of our planet. It is a complex system of interconnected bodies of water, including the open ocean, the coastal waters, and the estuaries. The ocean plays a crucial role in regulating the Earth's climate, weather patterns, and the global food chain. It is also home to a vast array of marine life, including coral reefs, kelp forests, and deep-sea creatures that are still largely unexplored.\n\nDespite its importance, the ocean is facing numerous threats, including climate change, pollution, overfishing, and coastal erosion. Rising sea levels, increased storm intensity, and ocean acidification are all potential consequences of climate change. Additionally, pollution from human activities such as plastic waste, agricultural runoff, and industrial",
+    "pass": false
+   },
+   {
+    "id": "two_paragraphs-1",
+    "constraint": "two_paragraphs",
+    "prompt": "Write a short piece about a city park. Write exactly 2 paragraphs separated by the markdown divider ***.",
+    "output": "The city park was a tranquil oasis in the heart of the bustling metropolis. Its lush greenery and vibrant flowers created a haven for residents and visitors alike. The park's central lake was a popular spot for picnics and strolls, while the walking trails and playgrounds catered to families with children. As the sun began to set, the park transformed into a magical setting, with twinkling lights and the sound of chirping crickets filling the air.\n\nOn weekends, the park became a hub for community events, with concerts, festivals, and cultural performances drawing large crowds. The park's community garden was a testament to the park's dedication to sustainability, with residents growing their own fruits and vegetables. The park's management team worked tirelessly to maintain the park's beauty and ensure that it",
+    "pass": false
+   },
+   {
+    "id": "two_paragraphs-2",
+    "constraint": "two_paragraphs",
+    "prompt": "Write a short piece about learning to cook. Write exactly 2 paragraphs separated by the markdown divider ***.",
+    "output": "Learning to cook can be a daunting task, especially for those who have never cooked before. It's natural to feel overwhelmed by the vast array of ingredients, cooking techniques, and recipes available. However, with patience and practice, anyone can become a skilled cook. Start by experimenting with simple recipes, such as grilled cheese sandwiches or scrambled eggs, to build confidence in the kitchen. As you progress, you can move on to more complex dishes, like stir-fries and roasted vegetables.\n\nOne of the most important aspects of learning to cook is understanding the basics of kitchen safety. This includes handling sharp objects, using oven mitts, and keeping a clean and organized workspace. It's also essential to learn about different cooking techniques, such as saut\u00e9ing, roasting, and steaming, to develop",
+    "pass": false
+   },
+   {
+    "id": "two_paragraphs-3",
+    "constraint": "two_paragraphs",
+    "prompt": "Write a short piece about electric cars. Write exactly 2 paragraphs separated by the markdown divider ***.",
+    "output": "Electric cars have been gaining popularity in recent years due to their environmental benefits and cost-effectiveness. One of the primary advantages of electric cars is their zero tailpipe emissions, which significantly reduce greenhouse gas emissions and air pollution in urban areas. Additionally, electric cars are generally more fuel-efficient than their gasoline-powered counterparts, with some models achieving up to 50 miles per gallon in the city and 40 miles per gallon on the highway.\n\nThe cost of electric cars has also decreased significantly in recent years, making them more accessible to a wider range of consumers. Many manufacturers offer competitive pricing, and some even offer incentives and tax credits to help offset the higher upfront cost. Furthermore, the rapid advancements in technology have led to the development of more efficient and powerful electric motors, which have further increased the range and performance",
+    "pass": false
+   }
+  ]
+ },
+ "seconds": {
+  "arc": 2686.9701097011566,
+  "ifeval": 308.72807717323303
+ },
+ "platform": "Linux-6.1.189+-x86_64-with-glibc2.35"
+}
